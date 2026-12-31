@@ -15,8 +15,8 @@ importers:
         specifier: ^24.0.1
         version: 24.0.1
       codependence:
-        specifier: 1.2.0
-        version: 1.2.0
+        specifier: 1.3.1
+        version: 1.3.1
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -293,8 +293,8 @@ packages:
   cacheable@2.5.0:
     resolution: {integrity: sha512-60cyAOytib/OzBw1JNSoSV/boK1AtHryDIjvVBk7XbN4ugfkM3+Sry7fEjNgPMGgOjuaZPAp8ruZ0Cxafwyq9g==}
 
-  codependence@1.2.0:
-    resolution: {integrity: sha512-PnsfJ/tl0k69tReR2Hy7NjZsyaAn2EU/z/GsSmwo0VeSivbShPkyzBiVThTR8fiywWt2JbIGPJz20xZsrrIttQ==}
+  codependence@1.3.1:
+    resolution: {integrity: sha512-dsM5EcT8PnPRGSrFoxKI7+Jn1CwfyxkH37VSCrR3APAjnSYxG/Jvy9wlzSfS6GtSkOultwnNrkBYZqdQeKIWyA==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -700,7 +700,7 @@ snapshots:
       keyv: 5.6.0
       qified: 0.10.1
 
-  codependence@1.2.0: {}
+  codependence@1.3.1: {}
 
   cross-spawn@7.0.6:
     dependencies:
